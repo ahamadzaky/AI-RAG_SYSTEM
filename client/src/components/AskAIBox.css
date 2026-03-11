@@ -1,0 +1,95 @@
+.ask-box-container {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ask-box-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.ask-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.ask-form input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.ask-form input:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.ask-form button {
+  padding: 12px 24px;
+  white-space: nowrap;
+}
+
+.answer-container {
+  margin-top: 20px;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  border-left: 4px solid #007bff;
+}
+
+.answer-container h3 {
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.answer-text {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.relevant-chunks {
+  margin-top: 16px;
+}
+
+.relevant-chunks h4 {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.chunk {
+  background: white;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 4px;
+  border-left: 3px solid #28a745;
+}
+
+.chunk-text {
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.similarity {
+  color: #999;
+  font-size: 12px;
+}
+
+@media (max-width: 768px) {
+  .ask-form {
+    flex-direction: column;
+  }
+
+  .ask-form button {
+    width: 100%;
+  }
+}

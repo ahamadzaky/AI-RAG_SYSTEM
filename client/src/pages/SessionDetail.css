@@ -1,0 +1,102 @@
+.session-detail {
+  min-height: 100vh;
+  background-color: #f5f7fa;
+  padding: 20px;
+}
+
+.btn-back {
+  margin-bottom: 20px;
+}
+
+.progress-bar {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 30px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.stage {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  border-radius: 6px;
+  background-color: #e9ecef;
+  color: #666;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.stage.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.stage.done {
+  background-color: #28a745;
+  color: white;
+}
+
+.session-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.left-panel,
+.right-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.left-panel button {
+  margin-top: auto;
+  width: 100%;
+}
+
+.placeholder {
+  background: white;
+  border-radius: 8px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.placeholder p {
+  color: #999;
+  margin: 0;
+}
+
+@media (max-width: 968px) {
+  .session-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .progress-bar {
+    gap: 8px;
+  }
+
+  .stage {
+    padding: 8px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .session-detail {
+    padding: 12px;
+  }
+
+  .progress-bar {
+    margin-bottom: 20px;
+  }
+
+  .session-grid {
+    gap: 16px;
+  }
+}

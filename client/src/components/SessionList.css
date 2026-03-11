@@ -1,0 +1,83 @@
+.sessions-container {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.sessions-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.session-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  transition: all 0.3s;
+}
+
+.session-card:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+  border-color: #007bff;
+}
+
+.session-info {
+  flex: 1;
+}
+
+.session-info h3 {
+  margin: 0;
+  color: #333;
+  font-size: 16px;
+}
+
+.session-info .date {
+  color: #999;
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.session-info .status {
+  color: #28a745;
+  font-size: 13px;
+  margin: 4px 0;
+}
+
+.session-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: 16px;
+}
+
+.session-actions button {
+  padding: 8px 12px;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  .session-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .session-actions {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 12px;
+  }
+
+  .session-actions button {
+    flex: 1;
+  }
+}

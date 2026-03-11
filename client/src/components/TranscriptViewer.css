@@ -1,0 +1,126 @@
+.transcript-container {
+  background: white;
+  border-radius: 8px;
+  padding: 24px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.transcript-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.session-header {
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.session-header h3 {
+  margin: 0;
+  color: #333;
+}
+
+.session-header p {
+  color: #999;
+  margin: 4px 0 0 0;
+  font-size: 14px;
+}
+
+.transcript-section {
+  margin-bottom: 24px;
+}
+
+.transcript-section h4 {
+  color: #555;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.transcript-text {
+  background-color: #f8f9fa;
+  padding: 16px;
+  border-radius: 6px;
+  line-height: 1.8;
+  color: #555;
+  max-height: 400px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.chunks-section {
+  margin-bottom: 24px;
+}
+
+.chunks-section h4 {
+  color: #555;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.chunks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.chunk-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  border-left: 3px solid #007bff;
+}
+
+.chunk-number {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chunk-item p {
+  flex: 1;
+  color: #555;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.chunk-item .badge {
+  align-self: center;
+  margin-left: auto;
+}
+
+.transcript-stats {
+  display: flex;
+  gap: 24px;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 6px;
+  margin-top: 16px;
+}
+
+.transcript-stats p {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.pending {
+  color: #ffc107;
+  font-size: 16px;
+  text-align: center;
+  padding: 40px 20px;
+  background-color: #fffbf0;
+  border-radius: 6px;
+}
